@@ -1,0 +1,27 @@
+{
+  "name": "nicheiqs-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.darylerivers/nicheiqs",
+  "description": "MCP server for NicheIQs — AI-powered market niche research and winnability scoring.",
+  "main": "dist/index.js",
+  "bin": {
+    "nicheiqs-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darylerivers/nicheiqs-mcp.git"
+  },
+  "keywords": ["mcp", "niche-research", "market-research", "ai", "agents"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

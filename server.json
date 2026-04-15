@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.darylerivers/nicheiqs",
+  "description": "AI-powered market niche research and winnability scoring. Analyzes Reddit pain signals, Google Trends, and competition to score any niche 0–100. Built for indie founders and autonomous agents.",
+  "repository": {
+    "url": "https://github.com/darylerivers/nicheiqs-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "nicheiqs-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NICHE_ENGINE_API_KEY",
+          "description": "Your NicheIQs API key. Get one at https://nicheiqs.com/dashboard",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "NICHE_ENGINE_BASE_URL",
+          "description": "API base URL. Defaults to https://nicheiqs.com",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
